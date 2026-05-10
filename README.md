@@ -1,6 +1,7 @@
-# LearnIQ AI: Official Google ADK Multi-Agent System
+# LearnIQ AI: Rapid Innovator
+**Hackathon Team Repository: [hackindia-team:ai-agents-hackathon-2026:rapid-innovator]**
 
-LearnIQ AI is now powered by the official **Google Agent Development Kit (ADK)**. It uses a robust multi-agent architecture where a central orchestrator delegates tasks to specialized subject experts.
+LearnIQ AI is powered by the official **Google Agent Development Kit (ADK)**. It uses a robust multi-agent architecture where a central orchestrator delegates tasks to specialized subject experts.
 
 ## 🛠️ Google ADK Tools
 This system is built using the latest ADK patterns:
