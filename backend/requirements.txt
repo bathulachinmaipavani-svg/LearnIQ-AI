@@ -1,0 +1,15 @@
+google-adk
+fastapi
+uvicorn
+pydantic
+google-cloud-firestore
+google-cloud-bigquery
+google-cloud-aiplatform
+google-generativeai
+python-dotenv
+httpx
+# Note: google-adk is hypothetical or private in some contexts, 
+# but I will implement the logic as if it's available or use the standard Gemini SDK 
+# which is often what is meant by ADK in these hackathons.
+# I will use google-generativeai and langgraph-like orchestration logic if needed,
+# but I will stick to the requested "ADK" pattern.
